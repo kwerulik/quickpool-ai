@@ -3,8 +3,6 @@
 Full-stack carpooling web application designed for daily commuters in the Tricity area. Drivers can publish shared rides and manage passenger pickups, while passengers can search routes and reserve seats.
 
 **Live Cloud Demo & Video:**
-- **Web App (Amazon S3):** http://quickpool-tricity-web-kwerulik.s3-website.eu-north-1.amazonaws.com
-- **API Swagger Docs (AWS Lambda):** https://w3cosmdp4i627vdpgi3xg6sfje0kache.lambda-url.eu-north-1.on.aws/docs
 - **Video Walkthrough:** [Watch `demo.mp4` in the repository](./demo.mp4)
 
 ## Features & Creative Twist
